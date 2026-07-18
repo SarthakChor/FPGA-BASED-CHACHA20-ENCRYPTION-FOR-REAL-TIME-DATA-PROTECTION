@@ -1,0 +1,2 @@
+# FPGA-BASED-CHACHA20-ENCRYPTION-FOR-REAL-TIME-DATA-PROTECTION
+**FPGA-Based ChaCha20 Encryption for Real-Time Data Protection** implements the ChaCha20 stream cipher on an FPGA to enable high-speed, low-latency, and secure real-time data encryption. The design is optimized for efficient hardware resource utilization, making it suitable for embedded systems, IoT devices, and secure communication applications.
